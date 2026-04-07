@@ -34,6 +34,7 @@
 
 - 목적: 앱인토스 UI/UX 가이드, 브랜딩, TDS 사용법 확인
 - 주요 디렉터리: `design/`
+- 하위 인덱스: [design/INDEX.md](./design/INDEX.md)
 - 진입 문서:
   - [design/components.md](./design/components.md)
   - [design/miniapp-branding-guide.md](./design/miniapp-branding-guide.md)
@@ -104,6 +105,7 @@
 
 - 목적: 서버 연동용 REST API 확인
 - 주요 디렉터리: `api/`
+- 하위 인덱스: [api/INDEX.md](./api/INDEX.md)
 - 진입 문서:
   - [api/overview.md](./api/overview.md)
 - 주요 API 문서:
@@ -116,6 +118,9 @@
 
 - 목적: 클라이언트 프레임워크/컴포넌트/디바이스/광고/결제 SDK 참조 확인
 - 주요 디렉터리: `bedrock/reference/framework/`
+- 하위 인덱스:
+  - [bedrock/INDEX.md](./bedrock/INDEX.md)
+  - [bedrock/reference/framework/INDEX.md](./bedrock/reference/framework/INDEX.md)
 - 진입 문서:
   - [bedrock/overview.md](./bedrock/overview.md)
   - [bedrock/reference/framework/시작하기/overview.md](./bedrock/reference/framework/시작하기/overview.md)
@@ -130,6 +135,7 @@
 
 - 목적: Unity 포팅, 최적화, 디버깅, 광고 샘플 확인
 - 주요 디렉터리: `unity/`
+- 하위 인덱스: [unity/INDEX.md](./unity/INDEX.md)
 - 진입 문서:
   - [unity/intro/overview.md](./unity/intro/overview.md)
   - [unity/intro/migration-guide.md](./unity/intro/migration-guide.md)
